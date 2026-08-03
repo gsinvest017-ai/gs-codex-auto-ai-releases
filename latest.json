@@ -1,12 +1,12 @@
 {
   "app": {
-    "version": "0.11.0",
-    "tag": "app-v0.11.0",
-    "exe": "https://github.com/gsinvest017-ai/gs-codex-auto-ai-releases/releases/download/app-v0.11.0/CodexAutoAI-setup-0.11.0.exe"
+    "version": "0.12.0",
+    "tag": "app-v0.12.0",
+    "exe": "https://github.com/gsinvest017-ai/gs-codex-auto-ai-releases/releases/download/app-v0.12.0/CodexAutoAI-setup-0.12.0.exe"
   },
   "ext": {
-    "version": "0.11.0",
-    "tag": "ext-v0.11.0",
-    "vsix": "https://github.com/gsinvest017-ai/gs-codex-auto-ai-releases/releases/download/ext-v0.11.0/codexautoai-0.11.0.vsix"
+    "version": "0.12.0",
+    "tag": "ext-v0.12.0",
+    "vsix": "https://github.com/gsinvest017-ai/gs-codex-auto-ai-releases/releases/download/ext-v0.12.0/codexautoai-0.12.0.vsix"
   }
 }
