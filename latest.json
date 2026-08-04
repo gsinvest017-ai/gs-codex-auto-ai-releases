@@ -1,8 +1,8 @@
 {
   "app": {
-    "version": "0.13.0",
-    "tag": "app-v0.13.0",
-    "exe": "https://github.com/gsinvest017-ai/gs-codex-auto-ai-releases/releases/download/app-v0.13.0/CodexAutoAI-setup-0.13.0.exe"
+    "version": "0.13.1",
+    "tag": "app-v0.13.1",
+    "exe": "https://github.com/gsinvest017-ai/gs-codex-auto-ai-releases/releases/download/app-v0.13.1/CodexAutoAI-setup-0.13.1.exe"
   },
   "ext": {
     "version": "0.12.0",
